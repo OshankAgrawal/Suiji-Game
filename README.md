@@ -208,7 +208,7 @@ Add screenshots of the application here.
 Example:
 
 ```
-![App Screenshot](screenshots/home.png)
+<img src="screenshots/home.png" width="700">
 ```
 
 ---
