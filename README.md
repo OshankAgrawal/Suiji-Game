@@ -207,9 +207,9 @@ Add screenshots of the application here.
 
 Example:
 
-```
+
 <img src="screenshots/home.png" width="700">
-```
+
 
 ---
 
